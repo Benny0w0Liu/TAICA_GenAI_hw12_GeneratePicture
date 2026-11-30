@@ -3,7 +3,15 @@
 
 ---
 
-## 固定風格指示（系統層級）
+## 生成成果
+
+| 作品一｜宣傳海報 | 作品二｜學習圖卡 | 作品三｜活動封面 |
+|:-:|:-:|:-:|
+| ![宣傳海報](<Gemini_Generated_Image_mo8p4smo8p4smo8p (1).jpg>)| ![學習圖卡](<Gemini_Generated_Image_mo8p4smo8p4smo8p (2).jpg>) |  ![活動封面](Gemini_Generated_Image_mo8p4smo8p4smo8p.jpg) |
+
+---
+
+## 固定風格指示
 
 > Generate all images in traditional Japanese **Ukiyo-e woodblock print** style:
 > flat bold colors with thick clean outlines, limited palette (indigo blue, vermillion red, ochre, ivory, black),
